@@ -1,0 +1,637 @@
+{
+  "students": [
+    {
+      "id": "stu-002",
+      "rollNumber": "CSE2024002",
+      "fullName": "Priya Nair",
+      "department": "Computer Science Engineering",
+      "semester": 4,
+      "subjects": [
+        {
+          "name": "Data Structures & Algorithms",
+          "marks": 95,
+          "maxMarks": 100
+        },
+        {
+          "name": "Computer Networks",
+          "marks": 91,
+          "maxMarks": 100
+        },
+        {
+          "name": "Database Management Systems",
+          "marks": 97,
+          "maxMarks": 100
+        },
+        {
+          "name": "Operating Systems",
+          "marks": 89,
+          "maxMarks": 100
+        },
+        {
+          "name": "Discrete Mathematics",
+          "marks": 93,
+          "maxMarks": 100
+        }
+      ],
+      "totalMarks": 465,
+      "maxTotalMarks": 500,
+      "percentage": 93,
+      "grade": "A+",
+      "status": "Pass",
+      "rank": 1,
+      "createdAt": "2024-01-15T10:45:00.000Z",
+      "updatedAt": "2024-02-10T14:15:00.000Z"
+    },
+    {
+      "id": "stu-005",
+      "rollNumber": "IT2024001",
+      "fullName": "Vikram Reddy",
+      "department": "Information Technology",
+      "semester": 4,
+      "subjects": [
+        {
+          "name": "Web Technologies",
+          "marks": 90,
+          "maxMarks": 100
+        },
+        {
+          "name": "Cloud Computing",
+          "marks": 88,
+          "maxMarks": 100
+        },
+        {
+          "name": "Software Engineering",
+          "marks": 85,
+          "maxMarks": 100
+        },
+        {
+          "name": "Computer Architecture",
+          "marks": 78,
+          "maxMarks": 100
+        },
+        {
+          "name": "Information Security",
+          "marks": 92,
+          "maxMarks": 100
+        }
+      ],
+      "totalMarks": 433,
+      "maxTotalMarks": 500,
+      "percentage": 86.6,
+      "grade": "A",
+      "status": "Pass",
+      "rank": 2,
+      "createdAt": "2024-01-17T08:30:00.000Z",
+      "updatedAt": "2024-02-12T09:45:00.000Z"
+    },
+    {
+      "id": "stu-001",
+      "rollNumber": "CSE2024001",
+      "fullName": "Arjun Sharma",
+      "department": "Computer Science Engineering",
+      "semester": 4,
+      "subjects": [
+        {
+          "name": "Data Structures & Algorithms",
+          "marks": 88,
+          "maxMarks": 100
+        },
+        {
+          "name": "Computer Networks",
+          "marks": 75,
+          "maxMarks": 100
+        },
+        {
+          "name": "Database Management Systems",
+          "marks": 92,
+          "maxMarks": 100
+        },
+        {
+          "name": "Operating Systems",
+          "marks": 85,
+          "maxMarks": 100
+        },
+        {
+          "name": "Discrete Mathematics",
+          "marks": 79,
+          "maxMarks": 100
+        }
+      ],
+      "totalMarks": 419,
+      "maxTotalMarks": 500,
+      "percentage": 83.8,
+      "grade": "A",
+      "status": "Pass",
+      "rank": 3,
+      "createdAt": "2024-01-15T10:30:00.000Z",
+      "updatedAt": "2024-02-10T14:00:00.000Z"
+    },
+    {
+      "id": "stu-010",
+      "rollNumber": "IT2024002",
+      "fullName": "Divya Krishnan",
+      "department": "Information Technology",
+      "semester": 4,
+      "subjects": [
+        {
+          "name": "Web Technologies",
+          "marks": 83,
+          "maxMarks": 100
+        },
+        {
+          "name": "Cloud Computing",
+          "marks": 79,
+          "maxMarks": 100
+        },
+        {
+          "name": "Software Engineering",
+          "marks": 87,
+          "maxMarks": 100
+        },
+        {
+          "name": "Computer Architecture",
+          "marks": 74,
+          "maxMarks": 100
+        },
+        {
+          "name": "Information Security",
+          "marks": 81,
+          "maxMarks": 100
+        }
+      ],
+      "totalMarks": 404,
+      "maxTotalMarks": 500,
+      "percentage": 80.8,
+      "grade": "A",
+      "status": "Pass",
+      "rank": 4,
+      "createdAt": "2024-01-19T10:30:00.000Z",
+      "updatedAt": "2024-02-14T12:00:00.000Z"
+    },
+    {
+      "id": "stu-004",
+      "rollNumber": "ME2024001",
+      "fullName": "Sneha Kulkarni",
+      "department": "Mechanical Engineering",
+      "semester": 5,
+      "subjects": [
+        {
+          "name": "Thermodynamics",
+          "marks": 82,
+          "maxMarks": 100
+        },
+        {
+          "name": "Fluid Mechanics",
+          "marks": 78,
+          "maxMarks": 100
+        },
+        {
+          "name": "Manufacturing Processes",
+          "marks": 85,
+          "maxMarks": 100
+        },
+        {
+          "name": "Machine Design",
+          "marks": 80,
+          "maxMarks": 100
+        },
+        {
+          "name": "Engineering Mechanics",
+          "marks": 76,
+          "maxMarks": 100
+        }
+      ],
+      "totalMarks": 401,
+      "maxTotalMarks": 500,
+      "percentage": 80.2,
+      "grade": "A",
+      "status": "Pass",
+      "rank": 5,
+      "createdAt": "2024-01-16T10:15:00.000Z",
+      "updatedAt": "2024-02-11T12:00:00.000Z"
+    },
+    {
+      "id": "stu-007",
+      "rollNumber": "CSE2024003",
+      "fullName": "Karthik Rajan",
+      "department": "Computer Science Engineering",
+      "semester": 4,
+      "subjects": [
+        {
+          "name": "Data Structures & Algorithms",
+          "marks": 78,
+          "maxMarks": 100
+        },
+        {
+          "name": "Computer Networks",
+          "marks": 82,
+          "maxMarks": 100
+        },
+        {
+          "name": "Database Management Systems",
+          "marks": 75,
+          "maxMarks": 100
+        },
+        {
+          "name": "Operating Systems",
+          "marks": 80,
+          "maxMarks": 100
+        },
+        {
+          "name": "Discrete Mathematics",
+          "marks": 72,
+          "maxMarks": 100
+        }
+      ],
+      "totalMarks": 387,
+      "maxTotalMarks": 500,
+      "percentage": 77.4,
+      "grade": "B+",
+      "status": "Pass",
+      "rank": 6,
+      "createdAt": "2024-01-18T09:30:00.000Z",
+      "updatedAt": "2024-02-13T10:00:00.000Z"
+    },
+    {
+      "id": "stu-012",
+      "rollNumber": "CE2024002",
+      "fullName": "Neha Joshi",
+      "department": "Civil Engineering",
+      "semester": 6,
+      "subjects": [
+        {
+          "name": "Structural Analysis",
+          "marks": 79,
+          "maxMarks": 100
+        },
+        {
+          "name": "Geotechnical Engineering",
+          "marks": 75,
+          "maxMarks": 100
+        },
+        {
+          "name": "Transportation Engineering",
+          "marks": 81,
+          "maxMarks": 100
+        },
+        {
+          "name": "Hydraulics",
+          "marks": 73,
+          "maxMarks": 100
+        },
+        {
+          "name": "Concrete Technology",
+          "marks": 77,
+          "maxMarks": 100
+        }
+      ],
+      "totalMarks": 385,
+      "maxTotalMarks": 500,
+      "percentage": 77,
+      "grade": "B+",
+      "status": "Pass",
+      "rank": 7,
+      "createdAt": "2024-01-20T11:15:00.000Z",
+      "updatedAt": "2024-02-15T13:00:00.000Z"
+    },
+    {
+      "id": "stu-009",
+      "rollNumber": "ME2024002",
+      "fullName": "Siddharth Verma",
+      "department": "Mechanical Engineering",
+      "semester": 5,
+      "subjects": [
+        {
+          "name": "Thermodynamics",
+          "marks": 75,
+          "maxMarks": 100
+        },
+        {
+          "name": "Fluid Mechanics",
+          "marks": 72,
+          "maxMarks": 100
+        },
+        {
+          "name": "Manufacturing Processes",
+          "marks": 78,
+          "maxMarks": 100
+        },
+        {
+          "name": "Machine Design",
+          "marks": 70,
+          "maxMarks": 100
+        },
+        {
+          "name": "Engineering Mechanics",
+          "marks": 68,
+          "maxMarks": 100
+        }
+      ],
+      "totalMarks": 363,
+      "maxTotalMarks": 500,
+      "percentage": 72.6,
+      "grade": "B",
+      "status": "Pass",
+      "rank": 8,
+      "createdAt": "2024-01-19T08:00:00.000Z",
+      "updatedAt": "2024-02-14T09:15:00.000Z"
+    },
+    {
+      "id": "stu-003",
+      "rollNumber": "ECE2024001",
+      "fullName": "Rohan Mehta",
+      "department": "Electronics & Communication",
+      "semester": 3,
+      "subjects": [
+        {
+          "name": "Signals & Systems",
+          "marks": 72,
+          "maxMarks": 100
+        },
+        {
+          "name": "Digital Electronics",
+          "marks": 68,
+          "maxMarks": 100
+        },
+        {
+          "name": "Electromagnetic Theory",
+          "marks": 65,
+          "maxMarks": 100
+        },
+        {
+          "name": "Analog Circuits",
+          "marks": 70,
+          "maxMarks": 100
+        },
+        {
+          "name": "Engineering Mathematics",
+          "marks": 74,
+          "maxMarks": 100
+        }
+      ],
+      "totalMarks": 349,
+      "maxTotalMarks": 500,
+      "percentage": 69.8,
+      "grade": "B",
+      "status": "Pass",
+      "rank": 9,
+      "createdAt": "2024-01-16T09:00:00.000Z",
+      "updatedAt": "2024-02-11T11:30:00.000Z"
+    },
+    {
+      "id": "stu-011",
+      "rollNumber": "CSE2024004",
+      "fullName": "Rahul Gupta",
+      "department": "Computer Science Engineering",
+      "semester": 2,
+      "subjects": [
+        {
+          "name": "Programming Fundamentals",
+          "marks": 60,
+          "maxMarks": 100
+        },
+        {
+          "name": "Digital Logic",
+          "marks": 58,
+          "maxMarks": 100
+        },
+        {
+          "name": "Engineering Mathematics I",
+          "marks": 55,
+          "maxMarks": 100
+        },
+        {
+          "name": "Physics",
+          "marks": 62,
+          "maxMarks": 100
+        },
+        {
+          "name": "English Communication",
+          "marks": 70,
+          "maxMarks": 100
+        }
+      ],
+      "totalMarks": 305,
+      "maxTotalMarks": 500,
+      "percentage": 61,
+      "grade": "B",
+      "status": "Pass",
+      "rank": 10,
+      "createdAt": "2024-01-20T09:00:00.000Z",
+      "updatedAt": "2024-02-15T10:30:00.000Z"
+    },
+    {
+      "fullName": "Mohammed Amaan Khan",
+      "rollNumber": "25WU0101075",
+      "department": "Computer Science Engineering",
+      "semester": 2,
+      "subjects": [
+        {
+          "name": "Data Structures & Algorithms",
+          "marks": 61,
+          "maxMarks": 100
+        },
+        {
+          "name": "Computer Networks",
+          "marks": 47,
+          "maxMarks": 100
+        },
+        {
+          "name": "Database Management Systems",
+          "marks": 77,
+          "maxMarks": 100
+        },
+        {
+          "name": "Operating Systems",
+          "marks": 43,
+          "maxMarks": 100
+        },
+        {
+          "name": "Discrete Mathematics",
+          "marks": 55,
+          "maxMarks": 100
+        }
+      ],
+      "id": "stu-1778524972782-bxw6vn",
+      "totalMarks": 283,
+      "maxTotalMarks": 500,
+      "percentage": 56.6,
+      "grade": "C",
+      "status": "Pass",
+      "rank": 11,
+      "createdAt": "2026-05-11T18:42:52.783Z",
+      "updatedAt": "2026-05-11T18:43:26.690Z"
+    },
+    {
+      "id": "stu-006",
+      "rollNumber": "CE2024001",
+      "fullName": "Ananya Iyer",
+      "department": "Civil Engineering",
+      "semester": 6,
+      "subjects": [
+        {
+          "name": "Structural Analysis",
+          "marks": 55,
+          "maxMarks": 100
+        },
+        {
+          "name": "Geotechnical Engineering",
+          "marks": 48,
+          "maxMarks": 100
+        },
+        {
+          "name": "Transportation Engineering",
+          "marks": 62,
+          "maxMarks": 100
+        },
+        {
+          "name": "Hydraulics",
+          "marks": 45,
+          "maxMarks": 100
+        },
+        {
+          "name": "Concrete Technology",
+          "marks": 58,
+          "maxMarks": 100
+        }
+      ],
+      "totalMarks": 268,
+      "maxTotalMarks": 500,
+      "percentage": 53.6,
+      "grade": "C",
+      "status": "Pass",
+      "rank": 12,
+      "createdAt": "2024-01-17T11:00:00.000Z",
+      "updatedAt": "2024-02-12T14:20:00.000Z"
+    },
+    {
+      "id": "stu-008",
+      "rollNumber": "ECE2024002",
+      "fullName": "Meera Patel",
+      "department": "Electronics & Communication",
+      "semester": 3,
+      "subjects": [
+        {
+          "name": "Signals & Systems",
+          "marks": 35,
+          "maxMarks": 100
+        },
+        {
+          "name": "Digital Electronics",
+          "marks": 42,
+          "maxMarks": 100
+        },
+        {
+          "name": "Electromagnetic Theory",
+          "marks": 38,
+          "maxMarks": 100
+        },
+        {
+          "name": "Analog Circuits",
+          "marks": 40,
+          "maxMarks": 100
+        },
+        {
+          "name": "Engineering Mathematics",
+          "marks": 45,
+          "maxMarks": 100
+        }
+      ],
+      "totalMarks": 200,
+      "maxTotalMarks": 500,
+      "percentage": 40,
+      "grade": "D",
+      "status": "Fail",
+      "rank": 13,
+      "createdAt": "2024-01-18T10:45:00.000Z",
+      "updatedAt": "2024-02-13T11:30:00.000Z"
+    }
+  ],
+  "updateLogs": [
+    {
+      "id": "log-001",
+      "studentId": "stu-002",
+      "studentName": "Priya Nair",
+      "rollNumber": "CSE2024002",
+      "action": "UPDATE_MARKS",
+      "timestamp": "2024-02-10T14:15:00.000Z",
+      "details": "Marks updated for Database Management Systems: 94 → 97",
+      "teacher": "Prof. Rajesh Kumar"
+    },
+    {
+      "id": "log-002",
+      "studentId": "stu-001",
+      "studentName": "Arjun Sharma",
+      "rollNumber": "CSE2024001",
+      "action": "UPDATE_MARKS",
+      "timestamp": "2024-02-10T14:00:00.000Z",
+      "details": "Marks updated for Computer Networks: 72 → 75",
+      "teacher": "Prof. Anita Singh"
+    },
+    {
+      "id": "log-003",
+      "studentId": "stu-005",
+      "studentName": "Vikram Reddy",
+      "rollNumber": "IT2024001",
+      "action": "ADD",
+      "timestamp": "2024-01-17T08:30:00.000Z",
+      "details": "New student registered to Information Technology, Semester 4",
+      "teacher": "Admin"
+    },
+    {
+      "id": "log-004",
+      "studentId": "stu-008",
+      "studentName": "Meera Patel",
+      "rollNumber": "ECE2024002",
+      "action": "UPDATE_MARKS",
+      "timestamp": "2024-02-13T11:30:00.000Z",
+      "details": "Marks updated for Signals & Systems: 32 → 35",
+      "teacher": "Prof. Suresh Menon"
+    },
+    {
+      "id": "log-005",
+      "studentId": "stu-012",
+      "studentName": "Neha Joshi",
+      "rollNumber": "CE2024002",
+      "action": "ADD",
+      "timestamp": "2024-01-20T11:15:00.000Z",
+      "details": "New student registered to Civil Engineering, Semester 6",
+      "teacher": "Admin"
+    },
+    {
+      "id": "log-1778524972783-t5u9l4",
+      "studentId": "stu-1778524972782-bxw6vn",
+      "studentName": "Mohammed Amaan Khan",
+      "rollNumber": "25WU0101075",
+      "action": "ADD",
+      "timestamp": "2026-05-11T18:42:52.783Z",
+      "details": "New student registered to Computer Science Engineering, Semester 2",
+      "teacher": "Admin"
+    },
+    {
+      "id": "log-1778525006690-8fhjir",
+      "studentId": "stu-1778524972782-bxw6vn",
+      "studentName": "Mohammed Amaan Khan",
+      "rollNumber": "25WU0101075",
+      "action": "UPDATE_MARKS",
+      "timestamp": "2026-05-11T18:43:26.690Z",
+      "details": "Marks submitted (no changes)",
+      "teacher": "Prof. Anita Singh"
+    }
+  ],
+  "rollNumbers": [
+    "CSE2024001",
+    "CSE2024002",
+    "ECE2024001",
+    "ME2024001",
+    "IT2024001",
+    "CE2024001",
+    "CSE2024003",
+    "ECE2024002",
+    "ME2024002",
+    "IT2024002",
+    "CSE2024004",
+    "CE2024002",
+    "25WU0101075"
+  ]
+}
